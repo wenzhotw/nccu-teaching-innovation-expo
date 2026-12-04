@@ -1,0 +1,1 @@
+{ "name": "nccu-teaching-innovation-expo", "private": true, "type": "module", "scripts": { "build:courses": "node tools/build-courses.mjs" } }

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>走進課堂｜政大教學精進實驗計畫成果線上展（114-2）</title>
+<meta name="description" content="國立政治大學 114-2 教學精進實驗計畫成果線上展：九門課各自一個 3D 展間，從模擬法庭、AI 創作到學生策展，走進教學創新的現場。">
+<link rel="canonical" href="https://wenzhotw.github.io/nccu-teaching-innovation-expo/">
+<meta property="og:title" content="走進課堂｜政大教學精進實驗計畫成果線上展">
+<meta property="og:description" content="九門課、三個展區，一間間走進教學創新的課堂。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="c" aria-label="3D 展場，可用 WASD 或點擊地板移動"></canvas>
+
+<header class="hud top">
+  <div class="brand"><strong>走進課堂</strong><span>政大教學精進實驗計畫成果線上展・114-2</span><em id="where">大廳</em></div>
+  <nav class="tools">
+    <button id="back" hidden>← 大廳</button>
+    <button id="lite" aria-pressed="false">流暢模式：關</button>
+    <button id="help">怎麼逛</button>
+    <a class="btn" href="courses.html">文字版</a>
+  </nav>
+</header>
+<div id="hint" class="hint" hidden></div>
+<p class="hud bottom">WASD／方向鍵移動・拖曳轉視角・點地板走過去・點 <span class="kbd">i</span> 看內容</p>
+
+<section id="panel" class="panel" hidden role="dialog" aria-modal="false" aria-labelledby="panel-title">
+  <header><h2 id="panel-title"></h2><button id="panel-close" aria-label="關閉">✕</button></header>
+  <div id="panel-body"></div>
+</section>
+<div id="toast" class="toast" hidden></div>
+<div id="fade" class="fade on"></div>
+<div id="loading" class="loading"><div class="spinner"></div><p>展場佈置中…</p><noscript><p>需要 JavaScript 才能看 3D 展間，請改看 <a href="courses.html">文字版課程列表</a>。</p></noscript></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
