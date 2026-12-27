@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>走進課堂｜政大教學精進實驗計畫成果線上展（114-2）</title>
+<meta name="description" content="九門課、九間打開屋頂的迷你課堂。看課堂裡的人怎麼上課，再打開每門課的成果、學生回饋、老師介紹和課程大綱。">
+<!-- 對外宣傳時刪掉下一行，搜尋引擎才會收錄 -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&family=Huninn&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"><i id="eve"></i><canvas id="c" aria-label="九間打開屋頂的迷你課堂組成的小島，裡面的人正在上課"></canvas></div>
+<div class="tilt t"></div><div class="tilt b"></div>
+<div id="leaves" aria-hidden="true"></div>
+<p id="load">正在佈置教室</p>
+<header id="head">
+  <h1>走進課堂</h1>
+  <p>政大教學精進實驗計畫成果線上展・114-2</p>
+  <ul><li style="--z:var(--teal)">AI 怎麼進課堂</li><li style="--z:var(--gold)">學生怎麼走出教室</li><li style="--z:var(--coral)">教與學方法怎麼被重寫</li></ul>
+  <p id="lead"></p>
+  <button id="both">九門課一起看</button>
+</header>
+<nav id="tags" aria-label="九門課"></nav>
+<div id="bubs" aria-hidden="true"></div>
+<section id="card" aria-hidden="true">
+  <div id="way"><b></b><span aria-hidden="true"></span></div>
+  <div id="top"><p id="was"><b>以前</b><span></span></p><h2 id="slogan"></h2></div>
+  <p id="cname"></p>
+  <div id="teacher"><i id="mark" aria-hidden="true"></i><div><b id="who"></b><span id="unit"></span></div></div>
+  <ol id="notes" aria-label="觀察筆記"></ol>
+  <div id="stat"><strong></strong><p></p><div id="viz" aria-hidden="true"></div></div>
+  <div id="act"><div><button id="open">看完整介紹</button><small>場景與對話為示意</small></div><figure><canvas id="qr" aria-label="課綱網址 QR Code"></canvas><figcaption>用手機<br>看課綱</figcaption></figure></div>
+  <p class="src">場景與對話為示意，依成果報告改寫。</p>
+</section>
+<aside id="sheet" role="dialog" aria-modal="true" aria-label="課程完整介紹" aria-hidden="true"><nav><button data-to="great">厲害在哪</button><button data-to="how">怎麼做到</button><button data-to="data">成果</button><button data-to="voice">回饋</button><button data-to="teacher">老師<span class="wide">與大綱</span></button><button id="close" aria-label="關閉完整介紹">關閉</button></nav></aside>
+<div id="bar"><button id="prev" aria-label="上一間">上一間</button><button id="play">暫停</button><button id="next" aria-label="下一間">下一間</button><button id="all">全景</button><button id="wall">展場模式</button></div>
+<p id="say" class="vh" role="status"></p>
+<div id="fail">這台裝置沒辦法顯示 3D 畫面。</div>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
