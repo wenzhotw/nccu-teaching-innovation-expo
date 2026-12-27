@@ -14,7 +14,7 @@ const C = h => new THREE.Color(h), clamp = (x, a = 0, b = 1) => Math.min(b, Math
 
 /* ───────── 場景 ───────── */
 const canvas = $('#c'); let renderer;
-try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { $('#fail').style.display = 'grid'; throw e; }
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { document.body.classList.add('nogl'); throw e; }
 renderer.toneMapping = THREE.NoToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(24, 1, 4, 420);
 const amb = new THREE.HemisphereLight(STYLE.skyFill, STYLE.groundFill, STYLE.fill); scene.add(amb);
